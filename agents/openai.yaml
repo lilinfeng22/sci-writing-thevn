@@ -1,0 +1,6 @@
+interface:
+  display_name: "SCI-Writing-THEvn"
+  short_description: "Scientific editing with logic and fidelity checks"
+  default_prompt: "Use $sci-writing-thevn to revise the following environmental engineering text while preserving its scientific meaning and original wording."
+policy:
+  allow_implicit_invocation: false
